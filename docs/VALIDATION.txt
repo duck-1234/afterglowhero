@@ -1,0 +1,199 @@
+AFTERGLOW HERO OBJECT EDITION — VALIDATION
+
+Scope: static project checks and Python dry-run of selected math.
+GameMaker compiler/runtime: NOT executed. No runtime or performance pass is claimed.
+
+PASS: 182 checks
+
+PASS | Resource path | Obj_boss
+PASS | Resource path | Obj_enemy
+PASS | Resource path | Obj_game
+PASS | Resource path | Obj_pickup
+PASS | Resource path | Obj_player
+PASS | Resource path | Obj_projectile
+PASS | Resource path | Obj_ui
+PASS | Resource path | Room1
+PASS | Resource path | scr_afterglow
+PASS | Resource path | Spr_afterglow_run
+PASS | Resource path | Spr_enemy_drone
+PASS | Resource path | Spr_enemy_melee
+PASS | Resource path | Spr_enemy_nomal
+PASS | Resource path | Spr_enemy_ranged
+PASS | Resource path | Spr_opening_1
+PASS | Resource path | Spr_opening_2
+PASS | Resource path | Spr_opening_3
+PASS | Resource path | Spr_opening_4
+PASS | Resource path | Spr_opening_5
+PASS | Resource path | Spr_opening_6
+PASS | Resource path | Spr_opening_7
+PASS | Resource path | Spr_player_idle
+PASS | Resource path | Spr_player_move
+PASS | Resource path | Obj_enemy_melee
+PASS | Resource path | Obj_enemy_ranged
+PASS | Resource path | Obj_enemy_drone
+PASS | Resource path | Obj_world
+PASS | Resource path | Obj_platform
+PASS | Resource path | Obj_anchor
+PASS | Resource path | Obj_effect
+PASS | Resource path | Obj_hud
+PASS | Included file | afterglow_theme.ogg
+PASS | Included file | hit.ogg
+PASS | Included file | jump.ogg
+PASS | Included file | NanumFont_LICENSE.txt
+PASS | Included file | NanumGothic.ttf
+PASS | Included file | shot.ogg
+PASS | Included file | win.ogg
+PASS | Included file | ui_title_art.png
+PASS | Balanced delimiters | objects/Obj_boss/Create_0.gml
+PASS | Balanced delimiters | objects/Obj_boss/Draw_0.gml
+PASS | Balanced delimiters | objects/Obj_boss/Draw_64.gml
+PASS | Balanced delimiters | objects/Obj_boss/Step_0.gml
+PASS | Balanced delimiters | objects/Obj_enemy/Create_0.gml
+PASS | Balanced delimiters | objects/Obj_enemy/Draw_0.gml
+PASS | Balanced delimiters | objects/Obj_enemy/Draw_64.gml
+PASS | Balanced delimiters | objects/Obj_enemy/Step_0.gml
+PASS | Balanced delimiters | objects/Obj_enemy/CleanUp_0.gml
+PASS | Balanced delimiters | objects/Obj_game/CleanUp_0.gml
+PASS | Balanced delimiters | objects/Obj_game/Create_0.gml
+PASS | Balanced delimiters | objects/Obj_game/Draw_0.gml
+PASS | Balanced delimiters | objects/Obj_game/Draw_64.gml
+PASS | Balanced delimiters | objects/Obj_game/Step_0.gml
+PASS | Balanced delimiters | objects/Obj_game/Step_2.gml
+PASS | Balanced delimiters | objects/Obj_pickup/Create_0.gml
+PASS | Balanced delimiters | objects/Obj_pickup/Draw_0.gml
+PASS | Balanced delimiters | objects/Obj_pickup/Draw_64.gml
+PASS | Balanced delimiters | objects/Obj_pickup/Step_0.gml
+PASS | Balanced delimiters | objects/Obj_pickup/CleanUp_0.gml
+PASS | Balanced delimiters | objects/Obj_player/Create_0.gml
+PASS | Balanced delimiters | objects/Obj_player/Draw_0.gml
+PASS | Balanced delimiters | objects/Obj_player/Draw_64.gml
+PASS | Balanced delimiters | objects/Obj_player/Step_0.gml
+PASS | Balanced delimiters | objects/Obj_projectile/Create_0.gml
+PASS | Balanced delimiters | objects/Obj_projectile/Draw_0.gml
+PASS | Balanced delimiters | objects/Obj_projectile/Draw_64.gml
+PASS | Balanced delimiters | objects/Obj_projectile/Step_0.gml
+PASS | Balanced delimiters | objects/Obj_projectile/CleanUp_0.gml
+PASS | Balanced delimiters | objects/Obj_ui/Create_0.gml
+PASS | Balanced delimiters | objects/Obj_ui/Draw_64.gml
+PASS | Balanced delimiters | objects/Obj_ui/Step_0.gml
+PASS | Balanced delimiters | objects/Obj_ui/CleanUp_0.gml
+PASS | Balanced delimiters | objects/Obj_enemy_melee/Create_0.gml
+PASS | Balanced delimiters | objects/Obj_enemy_ranged/Create_0.gml
+PASS | Balanced delimiters | objects/Obj_enemy_drone/Create_0.gml
+PASS | Balanced delimiters | objects/Obj_platform/Create_0.gml
+PASS | Balanced delimiters | objects/Obj_platform/Draw_0.gml
+PASS | Balanced delimiters | objects/Obj_platform/CleanUp_0.gml
+PASS | Balanced delimiters | objects/Obj_anchor/Create_0.gml
+PASS | Balanced delimiters | objects/Obj_anchor/Draw_0.gml
+PASS | Balanced delimiters | objects/Obj_anchor/CleanUp_0.gml
+PASS | Balanced delimiters | objects/Obj_world/Create_0.gml
+PASS | Balanced delimiters | objects/Obj_world/Draw_64.gml
+PASS | Balanced delimiters | objects/Obj_effect/Create_0.gml
+PASS | Balanced delimiters | objects/Obj_effect/Step_0.gml
+PASS | Balanced delimiters | objects/Obj_effect/Draw_0.gml
+PASS | Balanced delimiters | objects/Obj_effect/Draw_64.gml
+PASS | Balanced delimiters | objects/Obj_hud/Create_0.gml
+PASS | Balanced delimiters | objects/Obj_hud/Step_2.gml
+PASS | Balanced delimiters | objects/Obj_hud/Draw_64.gml
+PASS | Balanced delimiters | scripts/scr_afterglow/scr_afterglow.gml
+PASS | Balanced delimiters | rooms/Room1/RoomCreationCode.gml
+PASS | Event source | Obj_boss/Create_0
+PASS | Event source | Obj_boss/Step_0
+PASS | Event source | Obj_boss/Draw_0
+PASS | Event source | Obj_boss/Draw_64
+PASS | Event source | Obj_enemy/Create_0
+PASS | Event source | Obj_enemy/Step_0
+PASS | Event source | Obj_enemy/Draw_0
+PASS | Event source | Obj_enemy/Draw_64
+PASS | Event source | Obj_enemy/CleanUp_0
+PASS | Event source | Obj_game/Create_0
+PASS | Event source | Obj_game/Step_0
+PASS | Event source | Obj_game/Draw_0
+PASS | Event source | Obj_game/CleanUp_0
+PASS | Event source | Obj_game/Draw_64
+PASS | Event source | Obj_game/Step_2
+PASS | Event source | Obj_pickup/Create_0
+PASS | Event source | Obj_pickup/Step_0
+PASS | Event source | Obj_pickup/Draw_0
+PASS | Event source | Obj_pickup/Draw_64
+PASS | Event source | Obj_pickup/CleanUp_0
+PASS | Event source | Obj_player/Create_0
+PASS | Event source | Obj_player/Step_0
+PASS | Event source | Obj_player/Draw_0
+PASS | Event source | Obj_player/Draw_64
+PASS | Event source | Obj_projectile/Create_0
+PASS | Event source | Obj_projectile/Step_0
+PASS | Event source | Obj_projectile/Draw_0
+PASS | Event source | Obj_projectile/Draw_64
+PASS | Event source | Obj_projectile/CleanUp_0
+PASS | Event source | Obj_ui/Create_0
+PASS | Event source | Obj_ui/Draw_64
+PASS | Event source | Obj_ui/Step_0
+PASS | Event source | Obj_ui/CleanUp_0
+PASS | Event source | Obj_enemy_melee/Create_0
+PASS | Event source | Obj_enemy_ranged/Create_0
+PASS | Event source | Obj_enemy_drone/Create_0
+PASS | Event source | Obj_platform/Create_0
+PASS | Event source | Obj_platform/Draw_0
+PASS | Event source | Obj_platform/CleanUp_0
+PASS | Event source | Obj_anchor/Create_0
+PASS | Event source | Obj_anchor/Draw_0
+PASS | Event source | Obj_anchor/CleanUp_0
+PASS | Event source | Obj_world/Create_0
+PASS | Event source | Obj_world/Draw_64
+PASS | Event source | Obj_effect/Create_0
+PASS | Event source | Obj_effect/Step_0
+PASS | Event source | Obj_effect/Draw_0
+PASS | Event source | Obj_effect/Draw_64
+PASS | Event source | Obj_hud/Create_0
+PASS | Event source | Obj_hud/Step_2
+PASS | Event source | Obj_hud/Draw_64
+PASS | All ag_* symbols defined | []
+PASS | Game context references | []
+PASS | HUD read-only data boundary
+PASS | HUD independent of menu/dialogue
+PASS | Only stateless script remains
+PASS | Enemy types inherit actor events
+PASS | Synthetic HP clamp
+PASS | Synthetic platform landing
+PASS | Synthetic grapple constraint
+PASS | Synthetic registry cleanup
+PASS | Synthetic final boss phase transition
+PASS | Synthetic checkpoint indexing
+PASS | Synthetic HUD meter bounds
+PASS | Editable property retained | Obj_hud.show_player
+PASS | Editable property retained | Obj_hud.show_mission
+PASS | Editable property retained | Obj_hud.show_boss
+PASS | Editable property retained | Obj_hud.show_controls
+PASS | Editable property retained | Obj_hud.show_notifications
+PASS | Editable property retained | Obj_hud.player_x
+PASS | Editable property retained | Obj_hud.player_y
+PASS | Editable property retained | Obj_hud.mission_x
+PASS | Editable property retained | Obj_hud.mission_y
+PASS | Editable property retained | Obj_hud.boss_x
+PASS | Editable property retained | Obj_hud.boss_y
+PASS | Editable property retained | Obj_hud.notice_y
+PASS | Editable property retained | Obj_hud.controls_y
+PASS | Editable property retained | Obj_hud.panel_opacity
+PASS | Editable property retained | Obj_hud.smoothing
+PASS | Editable property retained | Obj_player.move_speed
+PASS | Editable property retained | Obj_player.jump_speed
+PASS | Editable property retained | Obj_player.gravity_force
+PASS | Editable property retained | Obj_player.energy_recovery
+PASS | Editable property retained | Obj_player.invulnerability_frames
+PASS | Editable property retained | Obj_platform.ww
+PASS | Editable property retained | Obj_platform.hh
+PASS | Editable property retained | Obj_platform.oneway
+PASS | Mission text fits | 교전 중 · 공격 예고를 주시하세요
+PASS | Mission text fits | 침공 괴수를 저지하라
+PASS | Title copy fits
+
+Manual GameMaker acceptance tests still required:
+1. Open YYP, compile, start new story, step/skip opening.
+2. Move, variable jump, drop-through, grapple, aimed shots, melee.
+3. Verify each enemy type, projectile collision and pickup cleanup.
+4. Save checkpoint, title, continue, death and retry.
+5. Pause/resume using ESC and mouse; M sound toggle.
+6. Complete stages 1-4 and final boss phase 2 and ending.
+7. Change Obj_hud variable definitions and confirm only HUD layout changes.
+8. Verify at window sizes 1280x720 and fullscreen/high-DPI.

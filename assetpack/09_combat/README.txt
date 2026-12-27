@@ -1,0 +1,1 @@
+Horizontal RGBA PNG strips. Frame count is the number after _strip. Grounded character alignment is bottom-centered, hover units centered. No offsets or collision masks are embedded. Attack/stagger sequences are intended for state-driven playback, not continuous loops. The final boss, slash, lance and combat effects are reused from the previous revision.

@@ -1,0 +1,10 @@
+g=instance_find(Obj_game,0);
+xx=x;yy=y;
+if(!variable_instance_exists(id,"dx")) dx=0;
+if(!variable_instance_exists(id,"dy")) dy=0;
+if(!variable_instance_exists(id,"team")) team=0;
+if(!variable_instance_exists(id,"damage")) damage=12;
+if(!variable_instance_exists(id,"rr")) rr=4;
+if(!variable_instance_exists(id,"shot_spr")) shot_spr=-1;
+life=150;array_push(g.bullets,id);
+prev_x=xx;prev_y=yy;

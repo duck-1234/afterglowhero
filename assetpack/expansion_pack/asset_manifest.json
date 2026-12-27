@@ -1,0 +1,2198 @@
+[
+  {
+    "path": "01_effects/fx_impact_red_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_explosion_red_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_slash_red_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_ring_red_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_muzzle_red_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_spark_red_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_aura_red_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 10,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_dash_red_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_charge_red_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 10,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_teleport_red_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_impact_amber_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_explosion_amber_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_slash_amber_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_ring_amber_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_muzzle_amber_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_spark_amber_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_aura_amber_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 10,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_dash_amber_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_charge_amber_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 10,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_teleport_amber_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_impact_cyan_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_explosion_cyan_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_slash_cyan_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_ring_cyan_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_muzzle_cyan_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_spark_cyan_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_aura_cyan_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 10,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_dash_cyan_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_charge_cyan_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 10,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_teleport_cyan_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_impact_violet_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_explosion_violet_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_slash_violet_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_ring_violet_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_muzzle_violet_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_spark_violet_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_aura_violet_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 10,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_dash_violet_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_charge_violet_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 10,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_teleport_violet_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_impact_green_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_explosion_green_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_slash_green_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_ring_green_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_muzzle_green_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_spark_green_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_aura_green_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 10,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_dash_green_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_charge_green_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 10,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_teleport_green_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_impact_white_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_explosion_white_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_slash_white_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_ring_white_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_muzzle_white_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_spark_white_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_aura_white_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 10,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_dash_white_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_charge_white_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 10,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "01_effects/fx_teleport_white_strip6.png",
+    "width": 96,
+    "height": 96,
+    "frames": 6,
+    "fps": 18,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_bolt_red_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_orb_red_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_missile_red_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_plasma_red_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_bolt_amber_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_orb_amber_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_missile_amber_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_plasma_amber_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_bolt_cyan_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_orb_cyan_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_missile_cyan_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_plasma_cyan_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_bolt_violet_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_orb_violet_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_missile_violet_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_plasma_violet_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_bolt_green_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_orb_green_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_missile_green_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_plasma_green_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_bolt_white_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_orb_white_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_missile_white_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "02_projectiles/projectile_plasma_white_strip6.png",
+    "width": 64,
+    "height": 32,
+    "frames": 6,
+    "fps": 14,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_health.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "04_pickups/pickup_health_strip6.png",
+    "width": 48,
+    "height": 48,
+    "frames": 6,
+    "fps": 8,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_energy.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "04_pickups/pickup_energy_strip6.png",
+    "width": 48,
+    "height": 48,
+    "frames": 6,
+    "fps": 8,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_shield.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "04_pickups/pickup_shield_strip6.png",
+    "width": 48,
+    "height": 48,
+    "frames": 6,
+    "fps": 8,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_ammo.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "04_pickups/pickup_ammo_strip6.png",
+    "width": 48,
+    "height": 48,
+    "frames": 6,
+    "fps": 8,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_coin.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "04_pickups/pickup_coin_strip6.png",
+    "width": 48,
+    "height": 48,
+    "frames": 6,
+    "fps": 8,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_rescue.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "04_pickups/pickup_rescue_strip6.png",
+    "width": 48,
+    "height": 48,
+    "frames": 6,
+    "fps": 8,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_key.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "04_pickups/pickup_key_strip6.png",
+    "width": 48,
+    "height": 48,
+    "frames": 6,
+    "fps": 8,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_chip.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "04_pickups/pickup_chip_strip6.png",
+    "width": 48,
+    "height": 48,
+    "frames": 6,
+    "fps": 8,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_repair.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "04_pickups/pickup_repair_strip6.png",
+    "width": 48,
+    "height": 48,
+    "frames": 6,
+    "fps": 8,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_overdrive.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "04_pickups/pickup_overdrive_strip6.png",
+    "width": 48,
+    "height": 48,
+    "frames": 6,
+    "fps": 8,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_grapple.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "04_pickups/pickup_grapple_strip6.png",
+    "width": 48,
+    "height": 48,
+    "frames": 6,
+    "fps": 8,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_jump.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "04_pickups/pickup_jump_strip6.png",
+    "width": 48,
+    "height": 48,
+    "frames": 6,
+    "fps": 8,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_dash.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_sword.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_blaster.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_drone.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_checkpoint.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_warning.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_objective.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_skull.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_sound.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_pause.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_play.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "03_icons/icon_home.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_crate.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_supply_crate.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_barrel.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_explosive_barrel.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_terminal.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_server.png",
+    "width": 64,
+    "height": 96,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_generator.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_beacon.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_checkpoint.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_antenna.png",
+    "width": 64,
+    "height": 96,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_lamp.png",
+    "width": 64,
+    "height": 96,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_vent.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_pipe.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_door.png",
+    "width": 64,
+    "height": 96,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_gate.png",
+    "width": 64,
+    "height": 96,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_turret.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_satellite.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_capsule.png",
+    "width": 64,
+    "height": 96,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_barricade.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_rubble.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_cable.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_sign.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_fan.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "05_props/prop_bridge_support.png",
+    "width": 64,
+    "height": 64,
+    "frames": 1,
+    "fps": 0,
+    "origin": "bottom_center",
+    "note": ""
+  },
+  {
+    "path": "06_tiles/rooftop/tile_rooftop_top_left.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/rooftop/tile_rooftop_top_middle.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/rooftop/tile_rooftop_top_right.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/rooftop/tile_rooftop_body.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/rooftop/tile_rooftop_bottom.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/rooftop/tile_rooftop_platform_left.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/rooftop/tile_rooftop_platform_middle.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/rooftop/tile_rooftop_platform_right.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/rooftop/tile_rooftop_wall.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/rooftop/tile_rooftop_hazard.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/rooftop/tile_rooftop_slope_up.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/rooftop/tile_rooftop_slope_down.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/factory/tile_factory_top_left.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/factory/tile_factory_top_middle.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/factory/tile_factory_top_right.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/factory/tile_factory_body.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/factory/tile_factory_bottom.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/factory/tile_factory_platform_left.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/factory/tile_factory_platform_middle.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/factory/tile_factory_platform_right.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/factory/tile_factory_wall.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/factory/tile_factory_hazard.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/factory/tile_factory_slope_up.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/factory/tile_factory_slope_down.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/laboratory/tile_laboratory_top_left.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/laboratory/tile_laboratory_top_middle.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/laboratory/tile_laboratory_top_right.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/laboratory/tile_laboratory_body.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/laboratory/tile_laboratory_bottom.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/laboratory/tile_laboratory_platform_left.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/laboratory/tile_laboratory_platform_middle.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/laboratory/tile_laboratory_platform_right.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/laboratory/tile_laboratory_wall.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/laboratory/tile_laboratory_hazard.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/laboratory/tile_laboratory_slope_up.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/laboratory/tile_laboratory_slope_down.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/ruins/tile_ruins_top_left.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/ruins/tile_ruins_top_middle.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/ruins/tile_ruins_top_right.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/ruins/tile_ruins_body.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/ruins/tile_ruins_bottom.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/ruins/tile_ruins_platform_left.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/ruins/tile_ruins_platform_middle.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/ruins/tile_ruins_platform_right.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/ruins/tile_ruins_wall.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/ruins/tile_ruins_hazard.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/ruins/tile_ruins_slope_up.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "06_tiles/ruins/tile_ruins_slope_down.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "32px grid; top surfaces y=0, platform top y=3; visual only, collision separate"
+  },
+  {
+    "path": "07_backgrounds/city/bg_city_sky.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0"
+  },
+  {
+    "path": "07_backgrounds/city/bg_city_far.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0.15"
+  },
+  {
+    "path": "07_backgrounds/city/bg_city_mid.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0.35"
+  },
+  {
+    "path": "07_backgrounds/city/bg_city_near.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0.7"
+  },
+  {
+    "path": "07_backgrounds/factory/bg_factory_sky.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0"
+  },
+  {
+    "path": "07_backgrounds/factory/bg_factory_far.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0.15"
+  },
+  {
+    "path": "07_backgrounds/factory/bg_factory_mid.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0.35"
+  },
+  {
+    "path": "07_backgrounds/factory/bg_factory_near.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0.7"
+  },
+  {
+    "path": "07_backgrounds/laboratory/bg_laboratory_sky.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0"
+  },
+  {
+    "path": "07_backgrounds/laboratory/bg_laboratory_far.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0.15"
+  },
+  {
+    "path": "07_backgrounds/laboratory/bg_laboratory_mid.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0.35"
+  },
+  {
+    "path": "07_backgrounds/laboratory/bg_laboratory_near.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0.7"
+  },
+  {
+    "path": "07_backgrounds/ruins/bg_ruins_sky.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0"
+  },
+  {
+    "path": "07_backgrounds/ruins/bg_ruins_far.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0.15"
+  },
+  {
+    "path": "07_backgrounds/ruins/bg_ruins_mid.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0.35"
+  },
+  {
+    "path": "07_backgrounds/ruins/bg_ruins_near.png",
+    "width": 480,
+    "height": 270,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "480x270; scale 2 for 960x540; repeat horizontally; parallax 0.7"
+  },
+  {
+    "path": "08_ui/ui_panel_red.png",
+    "width": 320,
+    "height": 96,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_mission_red.png",
+    "width": 280,
+    "height": 88,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_boss_red.png",
+    "width": 512,
+    "height": 48,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_dialogue_red.png",
+    "width": 640,
+    "height": 128,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_button_normal_red.png",
+    "width": 160,
+    "height": 40,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_button_hover_red.png",
+    "width": 160,
+    "height": 40,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_button_pressed_red.png",
+    "width": 160,
+    "height": 40,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_button_disabled_red.png",
+    "width": 160,
+    "height": 40,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_meter_frame_red.png",
+    "width": 256,
+    "height": 16,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_meter_fill_red.png",
+    "width": 248,
+    "height": 8,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_keycap_red.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_reticle_red.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_panel_amber.png",
+    "width": 320,
+    "height": 96,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_mission_amber.png",
+    "width": 280,
+    "height": 88,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_boss_amber.png",
+    "width": 512,
+    "height": 48,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_dialogue_amber.png",
+    "width": 640,
+    "height": 128,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_button_normal_amber.png",
+    "width": 160,
+    "height": 40,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_button_hover_amber.png",
+    "width": 160,
+    "height": 40,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_button_pressed_amber.png",
+    "width": 160,
+    "height": 40,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_button_disabled_amber.png",
+    "width": 160,
+    "height": 40,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_meter_frame_amber.png",
+    "width": 256,
+    "height": 16,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_meter_fill_amber.png",
+    "width": 248,
+    "height": 8,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_keycap_amber.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_reticle_amber.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_panel_cyan.png",
+    "width": 320,
+    "height": 96,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_mission_cyan.png",
+    "width": 280,
+    "height": 88,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_boss_cyan.png",
+    "width": 512,
+    "height": 48,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_dialogue_cyan.png",
+    "width": 640,
+    "height": 128,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_button_normal_cyan.png",
+    "width": 160,
+    "height": 40,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_button_hover_cyan.png",
+    "width": 160,
+    "height": 40,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_button_pressed_cyan.png",
+    "width": 160,
+    "height": 40,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_button_disabled_cyan.png",
+    "width": 160,
+    "height": 40,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_meter_frame_cyan.png",
+    "width": 256,
+    "height": 16,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_meter_fill_cyan.png",
+    "width": 248,
+    "height": 8,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_keycap_cyan.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  },
+  {
+    "path": "08_ui/ui_reticle_cyan.png",
+    "width": 32,
+    "height": 32,
+    "frames": 1,
+    "fps": 0,
+    "origin": "top_left",
+    "note": "Text-free. Draw game text separately. Panels: 9-slice borders 10px; bottom corner details may stretch."
+  }
+]

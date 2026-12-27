@@ -1,0 +1,23 @@
+font_delete(font_main);
+font_delete(font_small);
+audio_stop_all();
+audio_destroy_stream(snd_music);
+audio_destroy_stream(snd_shot);
+audio_destroy_stream(snd_hit);
+audio_destroy_stream(snd_jump);
+audio_destroy_stream(snd_win);
+for(var _i=0;_i<array_length(sfx_sounds);_i++) if(sfx_sounds[_i]>=0) audio_free_buffer_sound(sfx_sounds[_i]);
+for(var _i=0;_i<array_length(sfx_buffers);_i++) if(buffer_exists(sfx_buffers[_i])) buffer_delete(sfx_buffers[_i]);
+if(ds_exists(sfx_gate,ds_type_map)) ds_map_destroy(sfx_gate);
+window_set_cursor(cr_default);
+
+font_delete(font_heading);font_delete(font_title);
+if(sprite_exists(spr_pickup_health)) sprite_delete(spr_pickup_health);
+if(sprite_exists(spr_pickup_rescue)) sprite_delete(spr_pickup_rescue);
+if(sprite_exists(spr_projectile_hero)) sprite_delete(spr_projectile_hero);
+if(sprite_exists(spr_projectile_enemy)) sprite_delete(spr_projectile_enemy);
+for(var _i=0;_i<array_length(spr_enemy_custom);_i++) if(sprite_exists(spr_enemy_custom[_i])) sprite_delete(spr_enemy_custom[_i]);
+if(sprite_exists(spr_mecha)) sprite_delete(spr_mecha);
+var _extra_sprites=[spr_fx_impact_red,spr_fx_impact_cyan,spr_fx_muzzle,spr_fx_enemy_hit,spr_fx_enemy_defeat,spr_fx_explosion,spr_fx_boss_slash,spr_fx_boss_lance];
+for(var _i=0;_i<array_length(_extra_sprites);_i++) if(sprite_exists(_extra_sprites[_i])) sprite_delete(_extra_sprites[_i]);
+for(var _i=0;_i<array_length(spr_boss);_i++) if(sprite_exists(spr_boss[_i])) sprite_delete(spr_boss[_i]);
